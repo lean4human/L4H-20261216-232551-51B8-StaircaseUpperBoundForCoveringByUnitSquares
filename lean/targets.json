@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "c659c706f67dba05f9e05719b34c7ecd989ec255ee5e827f19c35107ec56236b",
-      "source": {
-        "revision": "cf19443c931ce1e894aeeea67889da1601aedbba",
-        "path": "README.md",
-        "sha256": "09136280fa8a63cc2ecb050596a5612bf0e472e1608e5054e1c150ee73100f72",
-        "authors": [
-          "Carolus"
-        ],
-        "locator": "Open Problem Garden, node 37327, comment 7003 by Carolus, July 29, 2011",
-        "prior_credit": "Carolus states the bound in a reader comment on July 29, 2011 and corrects the staircase description in a reply the same day. The claim here is the covering bound."
-      },
       "reading": {
         "en": {
           "statement": "For each positive integer $n$, a square of some real side $L>n$ can be covered with at most $n^2+n+1$ unit squares.",
@@ -35,7 +23,43 @@
           "title": "单位正方形覆盖的阶梯构造上界",
           "value": "该上界适用于每个正整数，也给出了渐近估计未明确覆盖的小阶数值。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Side length strictly exceeds the integer. All four sides of each square are included.",
+        "correspondence": {
+          "conclusion": "For each positive integer $n$, a square of some real side $L>n$ can be covered with at most $n^2+n+1$ unit squares.",
+          "correspondence": "The symbol Pi refers to the least count for some strictly larger side. Every covering is nonempty. Repeat a tile to reach the stated count if necessary. Independently rotated tiles may overlap.",
+          "definitions": "Translate and rotate the target to the box from zero to L in each coordinate. The two projection directions are orthogonal unit vectors. Each absolute projection from the center must be at most one half.",
+          "hypotheses": "Use closed unit squares with independent rotations and translations. Overlaps and protrusions are allowed. The entire closed target must be covered.",
+          "reviewer": "site-review-uCZDJZAYvBf9g-bi4LO3u89XxmlAX39dd-xIjgea9UQ",
+          "scope": "Every positive order. The extra side length may depend on the order.",
+          "source_statement": "For any positive integer n: Pi(n) does not exceed sqr(n)+n+1."
+        },
+        "dependencies": "Real arithmetic, natural order, absolute value and finite indices.",
+        "domains": "Finite indexed families of closed squares in the real Euclidean plane.",
+        "evidence": {
+          "audit_sha256": "b4cf0644c506c4e56cd4499b38fb21d71a2ceca89074daafbdcd5ffa8c3e4a2d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "536b704f8e4f4cfe1eaa3bb4c906068746ca9adcd0995e14c3ad782b5a1bfeaa"
+        },
+        "nonvacuity": "A grid with n plus one rows and n plus one columns covers a strictly larger square.",
+        "preparer": "site-publication-cf19443c931ce1e894aeeea67889da1601aedbba",
+        "reviewer": "site-review-uCZDJZAYvBf9g-bi4LO3u89XxmlAX39dd-xIjgea9UQ",
+        "source_sha256": "09136280fa8a63cc2ecb050596a5612bf0e472e1608e5054e1c150ee73100f72",
+        "target_digest": "c659c706f67dba05f9e05719b34c7ecd989ec255ee5e827f19c35107ec56236b"
+      },
+      "source": {
+        "authors": [
+          "Carolus"
+        ],
+        "locator": "Open Problem Garden, node 37327, comment 7003 by Carolus, July 29, 2011",
+        "path": "README.md",
+        "prior_credit": "Carolus states the bound in a reader comment on July 29, 2011 and corrects the staircase description in a reply the same day. The claim here is the covering bound.",
+        "revision": "cf19443c931ce1e894aeeea67889da1601aedbba",
+        "sha256": "09136280fa8a63cc2ecb050596a5612bf0e472e1608e5054e1c150ee73100f72"
+      },
+      "state": "ready",
+      "target_digest": "c659c706f67dba05f9e05719b34c7ecd989ec255ee5e827f19c35107ec56236b"
     }
   }
 }
