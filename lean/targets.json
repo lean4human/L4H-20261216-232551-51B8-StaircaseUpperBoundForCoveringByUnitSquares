@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232551-51B8-StaircaseUpperBoundForCoveringByUnitSquares",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c659c706f67dba05f9e05719b34c7ecd989ec255ee5e827f19c35107ec56236b",
+      "source": {
+        "revision": "cf19443c931ce1e894aeeea67889da1601aedbba",
+        "path": "README.md",
+        "sha256": "09136280fa8a63cc2ecb050596a5612bf0e472e1608e5054e1c150ee73100f72",
+        "authors": [
+          "Carolus"
+        ],
+        "locator": "Open Problem Garden, node 37327, comment 7003 by Carolus, July 29, 2011",
+        "prior_credit": "Carolus states the bound in a reader comment on July 29, 2011 and corrects the staircase description in a reply the same day. The claim here is the covering bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, a square of some real side $L>n$ can be covered with at most $n^2+n+1$ unit squares.",
+          "title": "A staircase upper bound for coverings by unit squares",
+          "value": "The bound holds even at small orders where an asymptotic estimate gives no threshold."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，都存在某个实数 $L>n$，使边长为 $L$ 的正方形能用至多 $n^2+n+1$ 个单位正方形覆盖。",
+          "title": "单位正方形覆盖的阶梯构造上界",
+          "value": "该上界适用于每个正整数，也给出了渐近估计未明确覆盖的小阶数值。"
+        }
+      }
+    }
+  }
 }
