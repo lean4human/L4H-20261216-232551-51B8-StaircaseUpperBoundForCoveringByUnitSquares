@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At the first order the formula gives three and the side still exceeds one.",
+      "clause": "orders",
+      "conclusion": "Every positive grid order occurs in the assertion.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. Every positive grid order occurs in the assertion.",
+      "dependencies": "The correction in comment 7006 modifies the staircase description. The numerical bound in comment 7003 stays unchanged.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "A covering using fewer tiles can repeat one tile because the target is nonempty and overlaps are permitted.",
+      "quantifiers": "Each positive order may have its own side and its own tile positions.",
+      "scope_and_credit": "The July 29 comment supplies the bound but no disjointness requirement is used. Every positive grid order occurs in the assertion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the first order the formula gives three and the side still exceeds one.",
+      "clause": "minimum",
+      "conclusion": "Feasibility at a count bounds the minimum from above.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. Feasibility at a count bounds the minimum from above.",
+      "dependencies": "The correction in comment 7006 modifies the staircase description. The numerical bound in comment 7003 stays unchanged.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "A covering using fewer tiles can repeat one tile because the target is nonempty and overlaps are permitted.",
+      "quantifiers": "Each positive order may have its own side and its own tile positions.",
+      "scope_and_credit": "The July 29 comment supplies the bound but no disjointness requirement is used. Feasibility at a count bounds the minimum from above.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the first order the formula gives three and the side still exceeds one.",
+      "clause": "number",
+      "conclusion": "The correction adds the order plus one to the grid count.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The correction adds the order plus one to the grid count.",
+      "dependencies": "The correction in comment 7006 modifies the staircase description. The numerical bound in comment 7003 stays unchanged.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "A covering using fewer tiles can repeat one tile because the target is nonempty and overlaps are permitted.",
+      "quantifiers": "Each positive order may have its own side and its own tile positions.",
+      "scope_and_credit": "The July 29 comment supplies the bound but no disjointness requirement is used. The correction adds the order plus one to the grid count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the first order the formula gives three and the side still exceeds one.",
+      "clause": "bound",
+      "conclusion": "The permitted poses cover the entire enlarged square.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The permitted poses cover the entire enlarged square.",
+      "dependencies": "The correction in comment 7006 modifies the staircase description. The numerical bound in comment 7003 stays unchanged.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "A covering using fewer tiles can repeat one tile because the target is nonempty and overlaps are permitted.",
+      "quantifiers": "Each positive order may have its own side and its own tile positions.",
+      "scope_and_credit": "The July 29 comment supplies the bound but no disjointness requirement is used. The permitted poses cover the entire enlarged square.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "536b704f8e4f4cfe1eaa3bb4c906068746ca9adcd0995e14c3ad782b5a1bfeaa",
+  "repository": "lean4human/L4H-20261216-232551-51B8-StaircaseUpperBoundForCoveringByUnitSquares",
+  "reviewer_operation": "site-review-uCZDJZAYvBf9g-bi4LO3u89XxmlAX39dd-xIjgea9UQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Each positive order may have its own side and its own tile positions. The correction in comment 7006 modifies the staircase description. The numerical bound in comment 7003 stays unchanged. At the first order the formula gives three and the side still exceeds one.",
+  "source_digest": "09136280fa8a63cc2ecb050596a5612bf0e472e1608e5054e1c150ee73100f72",
+  "target_id": "proposition"
+}
